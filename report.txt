@@ -1,0 +1,46 @@
+# RESTAURANT TIPPING ANALYSIS
+
+## 1. Introduction
+Restaurant Tipping Analysis is a Python-based data analysis project. It analyses restaurant bills, customer tips, party sizes, smoking status and dining time.
+
+## 2. Objective
+- To analyse customer tipping behaviour.
+- To calculate average tips.
+- To compare tipping patterns across different days.
+- To analyse Lunch and Dinner tipping patterns.
+- To understand the relationship between bill amount and tip.
+
+## 3. Technologies Used
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- Seaborn
+
+## 4. Dataset
+The project uses the Restaurant Tips dataset containing 244 records.
+
+## 5. Analysis Performed
+1. Statistical Summary
+2. Tip Percentage Analysis
+3. Day-wise Average Tip Analysis
+4. Lunch vs Dinner Analysis
+5. Smoker vs Non-Smoker Analysis
+6. Party Size vs Tip Analysis
+7. Correlation Analysis
+
+## 6. Key Findings
+- Average tip percentage is approximately 16.08%.
+- Sunday has the highest average tip by day.
+- Dinner has the highest average tip by dining time.
+- Smoker category has a slightly higher average tip.
+- Party size 6 has the highest average tip.
+- Total Bill and Tip have a positive correlation of 0.68.
+
+## 7. Conclusion
+This project helps understand restaurant customer tipping behaviour using Python data analysis and visualization techniques.
+
+The analysis shows relationships between restaurant bills, tips, party sizes and customer categories.
+
+## 8. Libraries Used
+NumPy, Pandas, Matplotlib and Seaborn.
